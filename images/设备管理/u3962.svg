@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="13px" height="13px" viewBox="3854 656 13 13" xmlns="http://www.w3.org/2000/svg">
+  <path d="M 3860.5 656  C 3864.14 656  3867 658.86  3867 662.5  C 3867 666.14  3864.14 669  3860.5 669  C 3856.86 669  3854 666.14  3854 662.5  C 3854 658.86  3856.86 656  3860.5 656  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" class="fill" />
+  <path d="M 3860.5 656.5  C 3863.86 656.5  3866.5 659.14  3866.5 662.5  C 3866.5 665.86  3863.86 668.5  3860.5 668.5  C 3857.14 668.5  3854.5 665.86  3854.5 662.5  C 3854.5 659.14  3857.14 656.5  3860.5 656.5  Z " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke" stroke-dashoffset="0.5" />
+  <path d="M 3860.5 665.75  C 3858.68 665.75  3857.25 664.32  3857.25 662.5  C 3857.25 660.68  3858.68 659.25  3860.5 659.25  C 3862.32 659.25  3863.75 660.68  3863.75 662.5  C 3863.75 664.32  3862.32 665.75  3860.5 665.75  " fill-rule="nonzero" fill="rgba(121, 121, 121, 1)" stroke="none" class="stroke btn_check" />
+</svg>

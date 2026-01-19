@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="18px" height="18px" viewBox="2044 547 18 18" xmlns="http://www.w3.org/2000/svg">
+  <path d="M 2044 549  A 2 2 0 0 1 2046 547 L 2060 547  A 2 2 0 0 1 2062 549 L 2062 563  A 2 2 0 0 1 2060 565 L 2046 565  A 2 2 0 0 1 2044 563 L 2044 549  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 0)" stroke="none" class="fill" />
+  <path d="M 2045 549  A 1 1 0 0 1 2046 548 L 2060 548  A 1 1 0 0 1 2061 549 L 2061 563  A 1 1 0 0 1 2060 564 L 2046 564  A 1 1 0 0 1 2045 563 L 2045 549  Z " stroke-width="2" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke" />
+  <path d="M 2047.857142857143 556  L 2051.714285714286 559.8571428571428  L 2058.1428571428573 550.8571428571429  " stroke-width="3.8571428571428577" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke btn_check" />
+</svg>
